@@ -1,0 +1,680 @@
+:root {
+    /* Cores da Paleta Profissional - Azul Slate Moderno */
+    --azul-escuro: #0F172A;      /* Fundo, navbar, footer */
+    --azul-medio: #1E293B;       /* Cards, seções secundárias */
+    --azul-claro: #334155;       /* Bordas, elementos hover */
+    --azul-destaque: #3B82F6;    /* Botões, links, destaques */
+    --fundo-claro: #F8FAFC;      /* Fundo da seção clara */
+
+    /* Cores de Texto */
+    --texto-principal: #1E293B;
+    --texto-claro: #F8FAFC;
+    --texto-secundario: #64748B;
+
+    /* Fontes */
+    --fonte-principal: 'Poppins', sans-serif;
+}
+
+/* ========================================================== */
+/* 2. ESTILOS GLOBAIS E RESET                                */
+/* ========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--fundo-claro);
+    color: var(--texto-principal);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    color: var(--azul-escuro);
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    color: var(--azul-destaque);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #2563EB;
+}
+
+/* ========================================================== */
+/* 3. CABEÇALHO E NAVEGAÇÃO                                  */
+/* ========================================================== */
+
+.header {
+    background-color: var(--azul-escuro);
+    color: var(--texto-claro);
+    padding: 1.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header__logo {
+    color: #E2E8F0;
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.header__link {
+    color: var(--texto-claro);
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.header__link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--azul-destaque);
+    transition: width 0.3s ease;
+}
+
+.header__link:hover::after {
+    width: 100%;
+}
+
+/* ========================================================== */
+/* 4. SEÇÃO INTRODUÇÃO                                       */
+/* ========================================================== */
+
+.intro {
+    background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-medio) 100%);
+    color: var(--texto-claro);
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 2rem;
+}
+
+.intro__title {
+    font-size: 3.5rem;
+    color: var(--texto-claro);
+    margin-bottom: 0.5rem;
+}
+
+.intro__highlight {
+    color: var(--azul-destaque);
+}
+
+.intro__subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+    color: #CBD5E1;
+}
+
+.intro__socials {
+    margin-bottom: 2rem;
+}
+
+.intro__socials a {
+    color: var(--texto-claro);
+    font-size: 1.8rem;
+    margin: 0 1rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.intro__socials a:hover {
+    transform: translateY(-5px);
+    color: var(--azul-destaque);
+}
+
+/* Foto em figura */
+.intro__photo {
+    margin: 0; /* remove espaçamento padrão do figure */
+}
+
+.intro__photo img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%; /* transforma em círculo */
+    object-fit: cover; /* mantém o rosto correto */
+    border: 4px solid #2563EB; /* cor estilizada da borda */
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .intro {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .intro__photo {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .intro__photo img {
+        margin-bottom: 1rem;
+    }
+}
+/* ========================================================== */
+/* 5. SEÇÕES GERAIS E TÍTULOS                                */
+/* ========================================================== */
+
+.section {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.section--dark {
+    background-color: var(--azul-escuro);
+    color: var(--texto-claro);
+}
+
+/* Título principal - versão unificada */
+.section__title {
+    font-size: 2.5rem;
+    color: var(--azul-escuro);
+    text-align: center;
+    margin-bottom: 3rem;
+    font-weight: 700;
+    position: relative;
+}
+
+.section__title--light {
+    color: var(--texto-claro);
+}
+
+.section__title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--azul-destaque), transparent);
+    margin: 1rem auto 0;
+    border-radius: 2px;
+}
+
+/* Sobre mim */
+.about__content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.about__intro {
+    font-size: 1.2rem;
+    color: var(--azul-escuro);
+    font-weight: 500;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.about__text {
+    font-size: 1.05rem;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+/* Caixa de interesses */
+.about__interests {
+    margin-top: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+    border-radius: 12px;
+    border-left: 4px solid var(--azul-destaque);
+}
+
+.about__interests-title {
+    font-size: 1.1rem;
+    color: var(--azul-escuro);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.about__interests-title::before {
+    content: '⚡';
+    font-size: 1.3rem;
+}
+
+.about__interests-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    list-style: none;
+}
+
+/* Tags */
+.interest-tag {
+    background-color: white;
+    color: var(--azul-medio);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.interest-tag:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(59, 130, 246, 0.2);
+}
+
+/* Botões da seção sobre */
+.about__actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/* Usa a versão global do .btn — NÃO duplicar */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.9rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn--primary {
+    background-color: var(--azul-destaque);
+    color: var(--texto-claro);
+    border: none;
+}
+
+.btn--primary:hover {
+    background-color: #2563EB;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(59, 130, 246, 0.3);
+}
+
+.btn--secondary {
+    background-color: transparent;
+    border: 2px solid var(--azul-escuro);
+    color: var(--azul-escuro);
+}
+
+.btn--secondary:hover {
+    background-color: var(--azul-escuro);
+    color: var(--texto-claro);
+    transform: translateY(-3px);
+}
+
+.btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .section {
+        padding: 3rem 1rem;
+    }
+
+    .section__title {
+        font-size: 2rem;
+    }
+
+    .about__intro {
+        font-size: 1.1rem;
+    }
+
+    .about__actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+
+/* ========================================================== */
+/* 6. BOTÕES                                                 */
+/* ========================================================== */
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 2.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(59, 130, 246, 0.3);
+}
+
+.btn--primary {
+    background-color: var(--azul-destaque);
+    color: var(--texto-claro);
+}
+
+.btn--primary:hover {
+    background-color: #2563EB;
+}
+
+.btn--secondary {
+    background-color: transparent;
+    border: 2px solid var(--azul-escuro);
+    color: var(--azul-escuro);
+}
+
+.btn--secondary:hover {
+    background-color: var(--azul-escuro);
+    color: var(--texto-claro);
+}
+
+/* ========================================================== */
+/* 7. SEÇÃO PORTFÓLIO                                        */
+/* ========================================================== */
+
+.portfolio__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+    margin-top: 3rem;
+}
+
+.portfolio__item {
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.portfolio__item:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15);
+}
+
+.portfolio__image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.portfolio__item:hover .portfolio__image {
+    transform: scale(1.05);
+}
+
+.portfolio__content {
+    padding: 1.8rem;
+}
+
+.portfolio__header {
+    margin-bottom: 1rem;
+}
+
+.portfolio__title {
+    font-size: 1.4rem;
+    color: var(--azul-escuro);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.portfolio__description {
+    color: var(--texto-secundario);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.2rem;
+}
+
+.portfolio__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.portfolio__tag {
+    background-color: #EFF6FF;
+    color: var(--azul-destaque);
+    padding: 0.4rem 0.9rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.portfolio__links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding-top: 1rem;
+    border-top: 1px solid #E2E8F0;
+}
+
+.portfolio__link {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.portfolio__link--demo {
+    background-color: var(--azul-destaque);
+    color: white;
+}
+
+.portfolio__link--demo:hover {
+    background-color: #2563EB;
+    transform: translateY(-2px);
+}
+
+.portfolio__link--code {
+    background-color: var(--azul-escuro);
+    color: white;
+}
+
+.portfolio__link--code:hover {
+    background-color: var(--azul-medio);
+    transform: translateY(-2px);
+}
+
+.portfolio__link--linkedin {
+    background-color: #0A66C2;
+    color: white;
+}
+
+.portfolio__link--linkedin:hover {
+    background-color: #004182;
+    transform: translateY(-2px);
+}
+
+.portfolio__link svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.portfolio__links-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.portfolio__link--full {
+    grid-column: 1 / -1;
+}
+
+/* Mobile melhorado */
+@media (max-width: 680px) {
+    .portfolio__grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .portfolio__image {
+        height: 200px;
+    }
+}
+
+/* ========================================================== */
+/* 8. SEÇÃO CONTATO                                          */
+/* ========================================================== */
+
+.contact__form {
+    max-width: 600px;
+    margin: 2rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact__input,
+.contact__textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #E2E8F0;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: var(--texto-principal);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact__input:focus,
+.contact__textarea:focus {
+    outline: none;
+    border-color: var(--azul-destaque);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.contact__textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Ajuste mobile */
+@media (max-width: 480px) {
+    .contact__form {
+        padding: 0 1rem;
+    }
+}
+
+/* ========================================================== */
+/* 9. RODAPÉ                                                 */
+/* ========================================================== */
+
+.footer {
+    background-color: var(--azul-escuro);
+    color: var(--texto-claro);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    border-top: 2px solid var(--azul-destaque);
+}
+
+/* Garantir que só o footer use esse UL */
+.footer ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+}
+
+/* Nav principal — agora 100% responsivo */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;       /* Ajuste correto */
+}
+
+/* Menu mobile */
+@media (max-width: 600px) {
+    nav {
+        gap: 1.5rem;
+    }
+}
+
+/* ========================================================== */
+/* 10. BOTÃO FLUTUANTE DO WHATSAPP                           */
+/* ========================================================== */
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background-color: var(--azul-destaque);
+    color: var(--texto-claro);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.2rem;
+    box-shadow: 0 4px 16px rgba(59, 130, 246, 0.4);
+    z-index: 1000;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    transform: scale(1.1);
+    background-color: #2563EB;
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+}
+
+/* Ajuste mobile — não atrapalha texto */
+@media (max-width: 480px) {
+    .whatsapp-button {
+        bottom: 15px;
+        right: 15px;
+        width: 55px;
+        height: 55px;
+        font-size: 1.9rem;
+    }
+}

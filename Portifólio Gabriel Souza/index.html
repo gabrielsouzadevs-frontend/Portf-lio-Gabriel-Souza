@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Gabriel Souza</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__logo">Gabriel Souza</h1>
+        <nav class="header__nav">
+            <a href="#sobre" class="header__link">Sobre</a>
+            <a href="#portfolio" class="header__link">Portfólio</a>
+            <a href="#contato" class="header__link">Contato</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <section class="intro">
+            <div class="intro__content">
+
+                <figure class="intro__photo">
+                <img src="./img/logo-gabriel.png" alt="Foto de Gabriel Souza">
+                </figure>
+
+                <h2 class="intro__title">Olá, eu sou <span class="intro__highlight">Gabriel Souza</span></h2>
+                <p class="intro__subtitle">Desenvolvedor web front-end junior, especializado em desenvolvimento web moderno com foco em usabilidade e design responsivo. </p>
+                <div class="intro__socials">
+                    <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" class="intro__socials-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/GSOUZA11" class="intro__socials-link"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/i/flow/login?lang=ro%3Flang%3Dcs" class="intro__socials-link"><i class="fab fa-twitter"></i></a>
+                </div>
+                <a href="#portfolio" class="btn btn--primary">Ver portfólio</a>
+            </div>
+        </section>
+
+         <section id="sobre" class="about section">
+        <h2 class="section__title">Sobre mim</h2>
+        
+        <div class="about__content">
+            <div>
+                <p class="about__intro">
+                    Desenvolvedor front-end apaixonado por criar interfaces intuitivas e experiências digitais memoráveis.
+                </p>
+                
+                <p class="about__text">
+                    Desenvolvedor front-end com experiência em Service Desk e Data Center, especializado em Python, JavaScript, ReactJS, Typescrift, HTML5 e CSS3.
+Com uma base sólida em suporte técnico e automação de processos, busco oportunidades para aplicar minhas habilidades em desenvolvimento web, infraestrutura de TI e suporte ao usuário.
+
+Nos últimos anos, mergulhei em linguagens de programação como Python, JavaScript, HTML e CSS, ReactJS, bem como em ferramentas como Git e Visual Studio Code. Recentemente, desenvolvemos projetos com foco em análise de dados e automação de processos, aplicando soluções que têm resultado em maior eficiência e insights para tomada de decisão.
+
+Sou pós-graduado em Engenharia de Inteligência Artificial, ampliando meu conhecimento em tecnologias emergentes, atualmente curso técnico em informatica para a Internet no Senac São Paulo.
+
+Sou proativo, organizado e adaptável, focado em entregar soluções eficientes e de alta qualidade.
+
+Minha experiência vai desde a criação de interfaces web até a manutenção de data centers e suporte técnico de primeira linha, o que me permite oferecer soluções integradas e inovadoras.
+                </p>
+
+                <div class="about__interests">
+                    <h3 class="about__interests-title">Além do Código</h3>
+                    <ul class="about__interests-list">
+                        <li class="interest-tag">👨‍👩‍👧‍👦 Família</li>
+                        <li class="interest-tag">🏋️ Academia</li>
+                        <li class="interest-tag">🥊 Muay Thai</li>
+                        <li class="interest-tag">📚 Leitura</li>
+                        <li class="interest-tag">🎬 Ficção Científica</li>
+                        <li class="interest-tag">🐉 Anime</li>
+                        <li class="interest-tag">🍽️ Gastronomia</li>
+                        <li class="interest-tag">☕ Cafés</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="about__actions">
+                <a href="#" class="btn btn--primary" id="downloadCV">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Baixar CV
+                </a>
+                <a href="#contato" class="btn btn--secondary">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    Contato
+                </a>
+            </div>
+        </div>
+    </section>
+
+          <section id="portfolio" class="portfolio section">
+        <h2 class="section__title">Projetos em destaque</h2>
+        <p class="section__subtitle">
+            Explore uma seleção dos meus trabalhos mais recentes, demonstrando habilidades em desenvolvimento web moderno e design responsivo.
+        </p>
+        
+        <div class="portfolio__grid">
+            
+            <!-- PROJETO 1 -->
+            <div class="portfolio__item">
+                <img src="./img/spotify.png" 
+                     alt="Projeto Spotify" 
+                     class="portfolio__image">
+                
+                <div class="portfolio__content">
+                    <div class="portfolio__header">
+                        <h3 class="portfolio__title">Player Spotify Personalizado</h3>
+                        <p class="portfolio__description">
+                            Streaming de áudio Spotify desenvolvido como projeto pessoal, com interface minimalista e funcionalidades avançadas de playlist e equalização. Oferece acesso a milhões de músicas, podcasts e audiolivros de criadores do mundo todo.
+                        </p>
+                    </div>
+
+                    <div class="portfolio__tags">
+                        <span class="portfolio__tag">ReactJs</span>
+                        <span class="portfolio__tag">JavaScript</span>
+                        <span class="portfolio__tag">HTML5</span>
+                        <span class="portfolio__tag">CSS3</span>
+                        <span class="portfolio__tag">Vercel</span>
+                        <span class="portfolio__tag">VsCode</span>
+                        <span class="portfolio__tag">GitHub</span>
+                    </div>
+
+                    <div class="portfolio__links">
+                        <div class="portfolio__links-row">
+                            <a href="https://spotify-react-taupe-pi.vercel.app/" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--demo">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                                Demo
+                            </a>
+                            <a href="https://github.com/GSOUZA11/spotify-react" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--code">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                Código
+                            </a>
+                        </div>
+                        <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" 
+                           target="_blank" 
+                           class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                            Ver no LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJETO 2 -->
+            <div class="portfolio__item">
+                <img src="./img/petshopvet.png" 
+                     alt="Projeto Pet Shop Veterinario" 
+                     class="portfolio__image">
+                
+                <div class="portfolio__content">
+                    <div class="portfolio__header">
+                        <h3 class="portfolio__title">Site Pet Shop Veterinário</h3>
+                        <p class="portfolio__description">
+                            Sabemos o quanto seu pet é especial para voce. Mais do que um animal de estimação, ele é um membro da familia que enche sua vida de alegria e amor incondicional. Nossa missão é zelar pela saúde, segurança e felicidade do seu companheiro, oferecendo serviços de alta qualidade e um ambiente acolhedor, onde ele se sinta amado e respeitado.
+                        </p>
+                    </div>
+
+                    <div class="portfolio__tags">
+                        <span class="portfolio__tag">NextJs</span>
+                        <span class="portfolio__tag">TypeScript</span>
+                        <span class="portfolio__tag">Tailwind</span>
+                        <span class="portfolio__tag">Vercel</span>
+                        <span class="portfolio__tag">VsCode</span>
+                        <span class="portfolio__tag">GitHub</span>
+                    </div>
+
+                    <div class="portfolio__links">
+                        <div class="portfolio__links-row">
+                            <a href="https://pet-shop-veterinario-w25j.vercel.app/" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--demo">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                                Demo
+                            </a>
+                            <a href="https://github.com/GSOUZA11/Pet_Shop_Veterinario" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--code">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                Código
+                            </a>
+                        </div>
+                        <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" 
+                           target="_blank" 
+                           class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                            Ver no LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJETO 3 -->
+            <div class="portfolio__item">
+                <img src="./img/Glicare.png" 
+                     alt="Projeto App Glicare" 
+                     class="portfolio__image">
+                
+                <div class="portfolio__content">
+                    <div class="portfolio__header">
+                        <h3 class="portfolio__title">Glicare Controle da diabetes</h3>
+                        <p class="portfolio__description">
+                          O Glicare foi feito para facilitar seu cuidado com o diabetes, trazendo praticidade e controle para sua rotina. Se alimente nos horários certos, registre o histórico da sua glicemia e configure lembretes para medir a glicose. 
+                        </p>
+                    </div>
+
+                    <div class="portfolio__tags">
+                        <span class="portfolio__tag">NextJs</span>
+                        <span class="portfolio__tag">TypeScript</span>
+                        <span class="portfolio__tag">TailwindCSS</span>
+                        <span class="portfolio__tag">Vercel</span>
+                        <span class="portfolio__tag">VsCode</span>
+                        <span class="portfolio__tag">GitHub</span>
+                    </div>
+
+                    <div class="portfolio__links">
+                        <div class="portfolio__links-row">
+                            <a href="https://www.glicareapp.com.br/" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--demo">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                                Demo
+                            </a>
+                            <a href="https://github.com/Glicare-Pipoca-Agil/Glicare" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--code">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                Código
+                            </a>
+                        </div>
+                        <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" 
+                           target="_blank" 
+                           class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                            Ver no LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJETO 4 -->
+            <div class="portfolio__item">
+                <img src="./img/Lacrei Saude.png" 
+                     alt="Projeto Lacrei Saúde" 
+                     class="portfolio__image">
+                
+                <div class="portfolio__content">
+                    <div class="portfolio__header">
+                        <h3 class="portfolio__title">Site Lacrei Saúde</h3>
+                        <p class="portfolio__description">
+                            Conectamos pessoas LGBTQIAPN+ com profissionais de saúde qualificados, proporcionando experiências de cuidado seguras e inclusivas. Acreditamos que, ao possibilitar a inclusão clínica da nossa comunidade, transformamos o mundo...
+                        </p>
+                    </div>
+
+                    <div class="portfolio__tags">
+                        <span class="portfolio__tag">JavaScript</span>
+                        <span class="portfolio__tag">TypeScript</span>
+                        <span class="portfolio__tag">HTML5</span>
+                        <span class="portfolio__tag">CSS3</span>
+                        <span class="portfolio__tag">Vercel</span>
+                        <span class="portfolio__tag">VsCode</span>
+                        <span class="portfolio__tag">GitHub</span>
+                    </div>
+
+                    <div class="portfolio__links">
+                        <div class="portfolio__links-row">
+                            <a href="https://seu-projeto4.netlify.app" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--demo">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                </svg>
+                                Demo
+                            </a>
+                            <a href="https://github.com/seu-usuario/projeto4" 
+                               target="_blank" 
+                               class="portfolio__link portfolio__link--code">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                Código
+                            </a>
+                        </div>
+                        <a href="https://www.linkedin.com/in/seu-usuario/details/projects/" 
+                           target="_blank" 
+                           class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                            Ver no LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        
+    </section>
+
+    
+    <!-- PROJETO 5 -->
+
+ <div class="portfolio__grid">
+
+ 
+<div class="portfolio__item">
+    <img src="./img/studio_motion.png" 
+         alt="Studio Motion App" 
+         class="portfolio__image">
+
+    <div class="portfolio__content">
+        <div class="portfolio__header">
+            <h3 class="portfolio__title">Studio Motion - Criatividade em Movimento</h3>
+            <p class="portfolio__description">
+                Bem-vindo ao repositório do Studio Motion, uma landing page responsiva e animada para uma produtora de vídeos e design digital. Este projeto foi desenvolvido com foco em experiência visual, animações suaves e interface moderna.
+            </p>
+        </div>
+
+        <div class="portfolio__tags">
+            
+            <span class="portfolio__tag">HTML5</span>
+            <span class="portfolio__tag">CSS3</span>
+            <span class="portfolio__tag">Netlify</span>
+            <span class="portfolio__tag">VsCode</span>
+            <span class="portfolio__tag">GitHub</span>
+        </div>
+
+        <div class="portfolio__links">
+            <div class="portfolio__links-row">
+                <a href="https://studiomotionapp.netlify.app/principal" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--demo">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                    </svg>
+                    Demo
+                </a>
+                <a href="https://github.com/GSOUZA11/StudioMotionApp" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--code">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                    Código
+                </a>
+            </div>
+
+            <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" 
+               target="_blank" 
+               class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+                Ver no LinkedIn
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- PROJETO 6 -->
+<div class="portfolio__item">
+    <img src="./img/servidoresFTP_SFTP.png" 
+         alt="Projeto servidoresFTP e SFTP" 
+         class="portfolio__image">
+
+    <div class="portfolio__content">
+        <div class="portfolio__header">
+            <h3 class="portfolio__title">Servidores FTP e SFTP</h3>
+            <p class="portfolio__description">
+                Quando a segurança é prioridade, SFTP é a escolha certa. O SFTP oferece a mesma função básica do FTP, mas utiliza o tunelamento e realiza transferências de arquivos sobre SSH, o que é diferente da abordagem cliente-servidor e de transferência direta do FTP.
+            </p>
+        </div>
+
+        <div class="portfolio__tags">
+            <span class="portfolio__tag">HTML5</span>
+            <span class="portfolio__tag">CSS3</span>
+            <span class="portfolio__tag">JavaScript</span>
+            <span class="portfolio__tag">Netlify</span>
+            <span class="portfolio__tag">GitHub</span>
+            <span class="portfolio__tag">VsCode</span>
+        </div>
+
+        <div class="portfolio__links">
+            <div class="portfolio__links-row">
+                <a href="https://servidores-web.netlify.app/" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--demo">
+                    Demo
+                </a>
+                <a href="https://github.com/gabrielsouzadevs-frontend/Servidores-FTP-SFTP-server" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--code">
+                    Código
+                </a>
+            </div>
+
+            <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" 
+               target="_blank" 
+               class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                Ver no LinkedIn
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- PROJETO 7 -->
+<div class="portfolio__item">
+    <img src="./img/vision.png" 
+         alt="Projeto Ecommerce Vision" 
+         class="portfolio__image">
+
+    <div class="portfolio__content">
+        <div class="portfolio__header">
+            <h3 class="portfolio__title">Ecommerce Vision</h3>
+            <p class="portfolio__description">
+                O Ecommerce Vision é uma plataforma inovadora que transforma a experiência de compra de óculos no ambiente digital. o Ecommerce Vision oferece recomendações personalizadas baseadas no estilo e nas preferências do usuário, tornando a jornada de compra mais prática e assertiva. O resultado é uma experiência moderna, interativa e confiável, que aproxima o consumidor da marca e aumenta a confiança na escolha do produto.
+
+
+
+            </p>
+        </div>
+
+        <div class="portfolio__tags">
+            <span class="portfolio__tag">VueJs</span>
+            <span class="portfolio__tag">JavaScript</span>
+            <span class="portfolio__tag">CSS</span>
+            <span class="portfolio__tag">VsCode</span>
+            <span class="portfolio__tag">GitHub</span>
+        </div>
+
+        <div class="portfolio__links">
+            <div class="portfolio__links-row">
+                <a href="https://808b85c7-6009-4d3d-990d-d7c190add84b-00-3bm91836s9nfj.riker.replit.dev/" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--demo">
+                    Demo
+                </a>
+                <a href="https://github.com/gabrielsouzadevs-frontend/Ecommerce-Vision" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--code">
+                    Código
+                </a>
+            </div>
+
+            <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" 
+               target="_blank" 
+               class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                Ver no LinkedIn
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- PROJETO 8 -->
+<div class="portfolio__item">
+    <img src="./img/perfil-viagens.png" 
+         alt="Travelgram - Perfil de viagens" 
+         class="portfolio__image">
+
+    <div class="portfolio__content">
+        <div class="portfolio__header">
+            <h3 class="portfolio__title">Travelgram - Perfil de viagens</h3>
+            <p class="portfolio__description">
+               Amante de viagens, cultura e gastronomia. 🌍✈️
+Aqui compartilho as histórias registradas em cada clique, explorando cantinhos fascinantes do nosso planeta a partir da movimentada cidade de São Paulo. 🏙️📸
+            </p>
+        </div>
+
+        <div class="portfolio__tags">
+            <span class="portfolio__tag">HTML5</span>
+            <span class="portfolio__tag">CSS3</span>
+            <span class="portfolio__tag">VsCode</span>
+            <span class="portfolio__tag">GitHub</span>
+             <span class="portfolio__tag">Vercel</span>
+        </div>
+
+        <div class="portfolio__links">
+            <div class="portfolio__links-row">
+                <a href="https://travelgram-sable.vercel.app/" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--demo">
+                    Demo
+                </a>
+                <a href="https://github.com/GSOUZA11/Travelgram" 
+                   target="_blank" 
+                   class="portfolio__link portfolio__link--code">
+                    Código
+                </a>
+            </div>
+
+            <a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/" 
+               target="_blank" 
+               class="portfolio__link portfolio__link--linkedin portfolio__link--full">
+                Ver no LinkedIn
+            </a>
+        </div>
+    </div>
+</div>
+ </div>
+ </section>
+
+  <section id="contato" class="contact section">
+  <h2 class="section__title">Contato</h2>
+  <p class="section__text">Interessado(a) em trabalhar comigo? Entre em contato através do formulário abaixo:</p>
+  
+  <form onsubmit="sendWhatsAppMessage(event)" class="contact__form">
+    <input type="text" id="name" name="name" placeholder="Nome" required class="contact__input">
+    <input type="email" id="email" name="email" placeholder="Email" required class="contact__input">
+    <textarea id="message" name="message" placeholder="Mensagem" class="contact__textarea"></textarea>
+    <button type="submit" class="btn btn--primary">Enviar Mensagem</button>
+  </form>
+</section>
+
+
+
+    <footer class="footer">
+        <nav>
+                <ul style="text-align: center; list-style: none; display: flex; justify-content:space-between; padding: 0; margin: 0;">
+                    <li style="padding: 15px;"><a href="https://www.facebook.com/11980994351biel/">
+                         <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" width="32px" height="32px" ></a></li>
+                         <li style="padding: 15px;"><a href="https://github.com/GSOUZA11"> 
+                            <img src="./img/github.png" alt="github" width="32px" height="32px"></a></li>
+                    <li style="padding: 15px;"><a href="https://www.instagram.com"> 
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram" width="32px" height="32px"></a></li>
+                    <li style="padding: 15px;"><a href="https://www.linkedin.com/in/gabriel-souza-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-48b741139/"> 
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" alt="LinkedIn" width="32px" height="32px"></a>
+                    </li>
+                    
+                </ul>
+                
+            </nav>
+            
+           
+        <p>&copy; 2025 Gabriel Souza. Todos os direitos reservados.</p>
+       
+    </div>
+    </footer>
+
+    <a href="https://wa.me/5599999999999" class="whatsapp-button" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+<script>
+function sendWhatsAppMessage(event) {
+  event.preventDefault(); // impede envio padrão do form
+  
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const message = document.getElementById("message").value;
+  
+  // Coloque seu número com DDI + DDD + número
+  const phoneNumber = "5511999999999"; 
+  
+  // Monta o texto da mensagem
+  const text = `Nome: ${name}\nEmail: ${email}\nMensagem: ${message}`;
+  
+  // Primeiro tenta abrir no aplicativo
+  const appUrl = `whatsapp://send?phone=${phoneNumber}&text=${encodeURIComponent(text)}`;
+  
+  // Fallback para WhatsApp Web
+  const webUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(text)}`;
+  
+  // Testa se o navegador suporta o esquema whatsapp://
+  const iframe = document.createElement("iframe");
+  iframe.style.display = "none";
+  iframe.src = appUrl;
+  document.body.appendChild(iframe);
+  
+  // Se não abrir o app em alguns segundos, abre o Web
+  setTimeout(() => {
+    window.open(webUrl, "_blank");
+    document.body.removeChild(iframe);
+  }, 1500);
+}
+</script>
+
+</body>
+</html>
